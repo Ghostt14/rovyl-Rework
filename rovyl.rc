@@ -1,0 +1,2 @@
+// Resources linked into the executable: the app icon shown in Explorer, the taskbar and the tray.
+1 ICON "build/icon.ico"
